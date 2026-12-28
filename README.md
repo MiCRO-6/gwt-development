@@ -18,10 +18,11 @@ to include, etc.
  - [update]     Search bar is now enabled by default
  - [update]     Moved the page title below the auxiliary menu
  - [security]   PHP compatibility up to PHP 8.5
+ - [added]      Fix for Client-Side Media Processing Issues in WordPress 7.1 and Above on Certain Hosting Configurations
 
 ## Compatibility Specification
 - PHP 7.4 - 8.5
-- WordPress version 6.7 and up
+- WordPress version 6.9 and up
 - WAMP Server version 3.2.3 and up
 - XAMPP Server version 8.0.3 and up
 

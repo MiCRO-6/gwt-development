@@ -77,6 +77,11 @@ require get_template_directory() . '/inc/function-options.php';
 require get_template_directory() . '/inc/template-tags.php';
 
 /**
+* Plugins
+*/
+require get_template_directory() . '/inc/function-plugins.php';
+
+/**
 * Access
 */
 require get_template_directory() . '/inc/function-access.php';
@@ -114,11 +119,11 @@ require get_template_directory() . '/inc/function-wp_required-version.php';
 require get_template_directory() . '/inc/addsec.php';
 
 /**
-* Open external links in a new tab 
-*/
-//require get_template_directory() . '/inc/function-target_blank.php';
-
-/**
 * Theme Activation Notice
 */
 require get_template_directory() . '/inc/function-theme-activation-notice.php';
+
+/**
+* Disables the Client-Side Media Processing feature for WordPress 7.0 and above.
+*/
+require get_template_directory() . '/inc/client-side-media-processing.php';

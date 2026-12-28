@@ -54,8 +54,6 @@ is_active_sidebar('footer-4')): ?>
 </div><!-- #off-canvass-wrapper inner -->
 </div><!-- #off-canvass-wrapper -->
 
-<!-- TODO:  update the pst and footer script to the updated domain hosting. -->
-
 <!-- standard footer script -->
 <script type="text/javascript">
 (function(d, s, id) {

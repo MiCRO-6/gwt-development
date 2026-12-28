@@ -1,4 +1,4 @@
 Theme Name:	    Government Web Template
-Theme Version:  27.1.1
+Theme Version:  v2.33.2
 Author:         JK | GWHS
 Author email:	gwhssupport@dict.gov.ph
